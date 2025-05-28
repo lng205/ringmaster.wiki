@@ -37,12 +37,6 @@ Ringmaster FEC 是一个基于微软研究院开发的 [Ringmaster](https://gith
   - 硬件加速支持
   - 内存优化
 
-## 文档导航
-
-- [🏗️ 系统架构](系统架构) - 项目架构和技术栈说明
-- [👨‍💻 开发指南](开发指南) - 开发规范和性能优化
-- [❓ 常见问题](常见问题) - 常见问题解答
-
 ## 致谢
 
 - [Ringmaster](https://github.com/microsoft/ringmaster) - 原始项目
